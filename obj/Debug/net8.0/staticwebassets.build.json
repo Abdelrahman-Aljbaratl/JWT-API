@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "C+2d5ImyfmfOMNgwZsWs3OdtxZWSqucXsL2/aEesRNE=",
+  "Source": "JWTAPI-Template",
+  "BasePath": "_content/JWTAPI-Template",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
